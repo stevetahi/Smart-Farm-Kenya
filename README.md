@@ -103,3 +103,6 @@ The following describes the platform's capabilities and development direction. I
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+ ### link to smart farm kenya
+( https://smartfarm-two.vercel.app/dashboard)
+<img width="950" height="437" alt="image" src="https://github.com/user-attachments/assets/e4f385fa-7e8e-48c0-8174-6df49b85764f" />
